@@ -1,5 +1,5 @@
 # Studieteknik
-### [Se målpind](https://github.com/EnKop420/Studieteknik/wiki/Studieteknik/)
+### [Se målpind](https://tec.itslearning.com/ContentArea/ContentArea.aspx?LocationID=262032&LocationType=1&ElementID=2291899)
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
  * [Italic and Bold](https://user-images.githubusercontent.com/117071965/198971266-7168d9cc-726e-4f47-87a1-e854b8527882.png)
  * [Headers](https://user-images.githubusercontent.com/117071965/198971622-95413abb-bcfd-4fc8-b51f-e7dcd504777c.png)
