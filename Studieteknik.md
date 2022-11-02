@@ -10,3 +10,12 @@
  * [Paragraphs](https://user-images.githubusercontent.com/117071965/198981007-7bf98faa-e8f2-477f-815b-40643e75837f.png)
 
 [My Board](https://github.com/users/EnKop420/projects/1/views/1)
+
+ * []()
+
+#### Softwareudviklingmodeller:
+ 1. Vandfalds metoden. Da der kun er 1 som laver programmet og det er et intern program så der er ikke nogen kunde som har nogle ønsker / krav.
+ 2. Agil metoden. Da det er et spil som de lægger ud på et market som der nok skal opdateres rimelig tit i det.
+ 3. Agil metoden. Firmaet bestemmer selv designet men selve applikationen skal bruges af nogen andre og den skal nok også opdateres senere hen.
+
+####
