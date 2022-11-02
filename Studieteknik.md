@@ -14,9 +14,9 @@
  * []()
 
 #### Softwareudviklingmodeller:
- 1) Vandfalds metoden. Da der kun er 1 som laver programmet og det er et intern program så der er ikke nogen kunde som har nogle ønsker / krav.  
- 2) Agil metoden. Da det er et spil som de lægger ud på et market som der nok skal opdateres rimelig tit i det.  
- 3) Agil metoden. Firmaet bestemmer selv designet men selve applikationen skal bruges af nogen andre og den skal nok også opdateres senere hen.  
+ * 1 Vandfalds metoden. Da der kun er 1 som laver programmet og det er et intern program så der er ikke nogen kunde som har nogle ønsker / krav.  
+ * 2 Agil metoden. Da det er et spil som de lægger ud på et market som der nok skal opdateres rimelig tit i det.  
+ * 3 Agil metoden. Firmaet bestemmer selv designet men selve applikationen skal bruges af nogen andre og den skal nok også opdateres senere hen.  
 
 #### User Story for søgemaskinen for H3 Forløb:
- * 
+ * Programmet skal hjælpe brugeren med finde elever og lærer til hvert fag ved at søge på faget.
