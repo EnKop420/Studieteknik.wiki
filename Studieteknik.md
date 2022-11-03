@@ -21,6 +21,13 @@
 #### User Story for søgemaskinen for H3 Forløb:  
 Når du har valgt valgmulighed 1 skal du så vælge et fag. Når du har skrevet faget ind får du en liste af elever og lærer tilknyttet det fag
 
-#### Use Case
-![](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
+#### Use Case:
+[Use Case](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
+
+#### Wireframe:
+![](https://user-images.githubusercontent.com/117071965/199695036-fa438f67-ff89-4d45-8c14-35561d826b7a.png)
+![](https://user-images.githubusercontent.com/117071965/199695198-9c27d099-d151-408b-88a1-eba7abcf2ac3.png)
+
+
+
 
