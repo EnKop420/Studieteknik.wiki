@@ -11,8 +11,6 @@
 
 [My Board](https://github.com/users/EnKop420/projects/1/views/1)
 
- * []()
-
 #### Softwareudviklingmodeller:
  * 1 Vandfalds metoden. Da der kun er 1 som laver programmet og det er et intern program så der er ikke nogen kunde som har nogle ønsker / krav.  
  * 2 Agil metoden. Da det er et spil som de lægger ud på et market som der nok skal opdateres rimelig tit i det.  
@@ -25,7 +23,7 @@
 
 
 #### Use Case:
-[Use Case](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
+[Use Case](https://user-images.githubusercontent.com/117071965/199700881-c8c6c378-d16e-48b9-9142-3d143a812359.png)
 
 #### Wireframe:
 ![](https://user-images.githubusercontent.com/117071965/199699958-d8986580-2fb8-47af-ba24-d0078c49bb8e.png)
