@@ -19,7 +19,10 @@
  * 3 Agil metoden. Firmaet bestemmer selv designet men selve applikationen skal bruges af nogen andre og den skal nok også opdateres senere hen.  
 
 #### User Story for søgemaskinen for H3 Forløb:  
-Når du har valgt valgmulighed 1 skal du så vælge et fag. Når du har skrevet faget ind får du en liste af elever og lærer tilknyttet det fag
+ * Brugeren vælger valgmulighed 1, 2 eller 3.
+ * Bruger skal søge på hvad/hvem han vil have fat i
+ * Brugeren får et resultat angående om hans søgeresultat eksistere
+
 
 #### Use Case:
 [Use Case](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
