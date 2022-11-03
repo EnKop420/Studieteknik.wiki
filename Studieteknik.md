@@ -28,7 +28,7 @@
 [Use Case](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
 
 #### Wireframe:
-![](https://user-images.githubusercontent.com/117071965/199696852-3411a5dd-28dd-4f1b-a45c-43e1a436ad06.png)
+![](https://user-images.githubusercontent.com/117071965/199698145-8456fd41-bccb-44aa-b72e-e2a367edc7ed.png)
 
 #### Mockup:
 ![](https://user-images.githubusercontent.com/117071965/199695198-9c27d099-d151-408b-88a1-eba7abcf2ac3.png)
