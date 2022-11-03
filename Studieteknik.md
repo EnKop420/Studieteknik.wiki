@@ -26,6 +26,9 @@ Når du har valgt valgmulighed 1 skal du så vælge et fag. Når du har skrevet 
 
 #### Wireframe:
 ![](https://user-images.githubusercontent.com/117071965/199695036-fa438f67-ff89-4d45-8c14-35561d826b7a.png)
+
+####Mockup:
+
 ![](https://user-images.githubusercontent.com/117071965/199695198-9c27d099-d151-408b-88a1-eba7abcf2ac3.png)
 
 
