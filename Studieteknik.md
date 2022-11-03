@@ -22,5 +22,5 @@
 Når du har valgt valgmulighed 1 skal du så vælge et fag. Når du har skrevet faget ind får du en liste af elever og lærer tilknyttet det fag
 
 #### Use Case
-![]![image](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
+![](https://user-images.githubusercontent.com/117071965/199694481-e3ed71e8-f711-4f4a-888c-5a7f186b9398.png)
 
