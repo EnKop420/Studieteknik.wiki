@@ -18,5 +18,5 @@
  * 2 Agil metoden. Da det er et spil som de lægger ud på et market som der nok skal opdateres rimelig tit i det.  
  * 3 Agil metoden. Firmaet bestemmer selv designet men selve applikationen skal bruges af nogen andre og den skal nok også opdateres senere hen.  
 
-#### User Story for søgemaskinen for H3 Forløb:
- * Programmet skal hjælpe brugeren med finde elever og lærer til hvert fag ved at søge på faget.
+#### User Story for søgemaskinen for H3 Forløb:  
+Når du har valgt valgmulighed 1 skal du så vælge et fag. Når du har skrevet faget ind får du en liste af elever og lærer tilknyttet det fag
